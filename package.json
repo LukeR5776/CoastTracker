@@ -1,0 +1,18 @@
+{
+  "name": "block-island-coastal-explorer-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Block Island Coastal Risk & Bluff Explorer: Next.js frontend + FastAPI backend.",
+  "scripts": {
+    "postinstall": "npm --prefix frontend install --no-audit --no-fund",
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "npm --prefix frontend run dev",
+    "dev:api": "cd backend && python3 -m uvicorn main:app --reload --port 8000",
+    "build": "npm --prefix frontend run build",
+    "ingest": "cd backend && python3 scripts/ingest_gis.py",
+    "ingest:watch": "cd backend && python3 scripts/ingest_gis.py --watch"
+  },
+  "engines": {
+    "node": ">=18.18"
+  }
+}

@@ -1,0 +1,32 @@
+# Node / Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts.bak
+*.tsbuildinfo
+frontend/.env*.local
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/.env
+
+# Runtime data (keep the folders, not the contents)
+backend/data/*.db
+backend/data/*.db-journal
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Raw GIS drops can be large; keep folder skeleton only
+raw_gis/**/*
+!raw_gis/README.md
+!raw_gis/*/
+!raw_gis/*/.gitkeep
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

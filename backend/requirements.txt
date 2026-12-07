@@ -1,0 +1,19 @@
+# Block Island Coastal Risk & Bluff Explorer — backend
+# Python 3.10+ (tested on 3.13)
+
+# API server
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.8.0
+python-multipart>=0.0.9
+python-dotenv>=1.0.1
+
+# Live data
+httpx>=0.27.0
+
+# GIS pipeline (scripts/ingest_gis.py, scripts/generate_starter_data.py)
+geopandas>=1.0.1
+shapely>=2.0.6
+pyproj>=3.6.1
+pyogrio>=0.9.0
+pandas>=2.2.0

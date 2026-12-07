@@ -1,0 +1,5 @@
+# Optional: install to store observations in PostGIS instead of the default SQLite file.
+#   pip install -r requirements-postgis.txt
+#   export DATABASE_URL=postgresql://user:pass@localhost:5432/coastal
+-r requirements.txt
+psycopg[binary]>=3.2.0

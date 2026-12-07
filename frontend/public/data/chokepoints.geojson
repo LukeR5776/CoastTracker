@@ -1,0 +1,193 @@
+{
+ "type": "FeatureCollection",
+ "name": "chokepoints",
+ "metadata": {
+  "crs": "EPSG:4326",
+  "generator": "backend/scripts/generate_starter_data.py",
+  "starter": true,
+  "shoreline": "OpenStreetMap contributors (ODbL)",
+  "datum": "MLLW",
+  "units": "ft"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "corn-neck-crescent",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.568041,
+     41.185225
+    ]
+   },
+   "properties": {
+    "id": "corn-neck-crescent",
+    "name": "Corn Neck Road at Crescent Beach",
+    "short_name": "Corn Neck Rd",
+    "kind": "road",
+    "threshold_ft_mllw": 5.2,
+    "zoom": 15.6,
+    "wave_sensitive": true,
+    "swell_trigger_ft": 8,
+    "threshold_basis": "Lowest crown of Corn Neck Rd at the Scotch Beach dune gap.",
+    "consequence": "Corn Neck Road becomes impassable, cutting the north end of the island (Sandy Point, North Light, Clay Head) off from town.",
+    "access_note": "There is no alternate road to the Neck: travel before high tide or plan to stay north of the flooded section.",
+    "actions": [
+     "Check the 72-hour chart for the next high tide above 5.2 ft.",
+     "Do not drive through standing salt water; it hides washouts."
+    ],
+    "description": "Single road linking the Neck to Old Harbor, running just behind the Crescent Beach dunes.",
+    "threshold_source": "Starter estimate: verify against town survey or RI LiDAR (see README)."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mohegan-bluffs-staircase",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.559709,
+     41.151225
+    ]
+   },
+   "properties": {
+    "id": "mohegan-bluffs-staircase",
+    "name": "Mohegan Bluffs Overlook & Staircase",
+    "short_name": "Mohegan Bluffs",
+    "kind": "bluff",
+    "threshold_ft_mllw": 6.5,
+    "zoom": 16.2,
+    "wave_sensitive": true,
+    "swell_trigger_ft": 6,
+    "threshold_basis": "Bottom landing of the staircase where it meets the cobble beach.",
+    "consequence": "Waves reach the base of the ~150 ft clay-and-till bluff, undercutting the toe, triggering slumps and damaging the lower staircase.",
+    "access_note": "Stay off the staircase and beach; slumps can follow hours after the storm.",
+    "actions": [
+     "Stay back from the bluff edge: undercut crests fail without warning.",
+     "Log slumps or stair damage with the + button."
+    ],
+    "description": "Iconic south-shore bluffs west of Southeast Light; the island's fastest-retreating shoreline.",
+    "threshold_source": "Starter estimate: verify against town survey or RI LiDAR (see README)."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "old-harbor-ferry",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.556278,
+     41.172692
+    ]
+   },
+   "properties": {
+    "id": "old-harbor-ferry",
+    "name": "Old Harbor Ferry Landing",
+    "short_name": "Old Harbor Pier",
+    "kind": "pier",
+    "threshold_ft_mllw": 6.0,
+    "zoom": 16.4,
+    "wave_sensitive": false,
+    "swell_trigger_ft": 99,
+    "threshold_basis": "Deck / apron level at the ferry slip.",
+    "consequence": "Ferry operations from Point Judith and Newport are likely suspended and Water Street floods.",
+    "access_note": "Check ferry service alerts before travelling.",
+    "actions": [
+     "Expect ferry cancellations near peak water level.",
+     "Move vehicles off Water Street before high tide."
+    ],
+    "description": "Main ferry terminal and commercial waterfront of New Shoreham.",
+    "threshold_source": "Starter estimate: verify against town survey or RI LiDAR (see README)."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "new-harbor-gsp",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.57696,
+     41.181253
+    ]
+   },
+   "properties": {
+    "id": "new-harbor-gsp",
+    "name": "New Harbor / Great Salt Pond",
+    "short_name": "New Harbor",
+    "kind": "harbor",
+    "threshold_ft_mllw": 5.6,
+    "zoom": 15.4,
+    "wave_sensitive": false,
+    "swell_trigger_ft": 99,
+    "threshold_basis": "Ocean Ave at the New Harbor marina bulkheads.",
+    "consequence": "Ocean Ave and the marina parking areas flood; the seasonal ferry dock may be unusable.",
+    "access_note": "Use Beach Ave / Corn Neck Rd to reach Old Harbor if Ocean Ave is closed.",
+    "actions": [
+     "Double-check mooring lines and fenders before the peak.",
+     "Avoid parking along Ocean Ave."
+    ],
+    "description": "Protected harbor on the Great Salt Pond: marinas, the seasonal ferry and town moorings.",
+    "threshold_source": "Starter estimate: verify against town survey or RI LiDAR (see README)."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "gsp-entrance",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.585765,
+     41.198225
+    ]
+   },
+   "properties": {
+    "id": "gsp-entrance",
+    "name": "Great Salt Pond Entrance",
+    "short_name": "GSP Channel",
+    "kind": "inlet",
+    "threshold_ft_mllw": 6.3,
+    "zoom": 15.4,
+    "wave_sensitive": true,
+    "swell_trigger_ft": 7,
+    "threshold_basis": "Coast Guard Rd low point near the channel.",
+    "consequence": "Waves break over the jetties, Coast Guard Rd floods and the channel becomes dangerous to transit.",
+    "access_note": "Mariners: delay transits of the channel until after peak water and swell.",
+    "actions": [
+     "Avoid the jetties in large swell.",
+     "Check the swell arrow: NW swell drives into the channel."
+    ],
+    "description": "Dredged channel between Block Island Sound and the Great Salt Pond.",
+    "threshold_source": "Starter estimate: verify against town survey or RI LiDAR (see README)."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cooneymus-road",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.609776,
+     41.164048
+    ]
+   },
+   "properties": {
+    "id": "cooneymus-road",
+    "name": "Cooneymus Road",
+    "short_name": "Cooneymus Rd",
+    "kind": "road",
+    "threshold_ft_mllw": 7.4,
+    "zoom": 15.6,
+    "wave_sensitive": true,
+    "swell_trigger_ft": 7,
+    "threshold_basis": "Road end at the Cooneymus Beach swale.",
+    "consequence": "The west end of Cooneymus Rd and beach access flood; the bluff path at the beach erodes.",
+    "access_note": "Turn around before the swale; there is no through route at the beach end.",
+    "actions": [
+     "West-facing: most exposed in westerly and southwesterly storms."
+    ],
+    "description": "Rural road ending at the exposed west-shore Cooneymus Beach.",
+    "threshold_source": "Starter estimate: verify against town survey or RI LiDAR (see README)."
+   }
+  }
+ ]
+}

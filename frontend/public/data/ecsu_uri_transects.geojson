@@ -1,0 +1,568 @@
+{
+ "type": "FeatureCollection",
+ "name": "ecsu_uri_transects",
+ "metadata": {
+  "crs": "EPSG:4326",
+  "generator": "backend/scripts/generate_starter_data.py",
+  "starter": true,
+  "shoreline": "OpenStreetMap contributors (ODbL)",
+  "rate_units": "ft/yr (negative = retreat)"
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "MB-01",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.55424,
+      41.153655
+     ],
+     [
+      -71.553178,
+      41.151361
+     ]
+    ]
+   },
+   "properties": {
+    "id": "MB-01",
+    "name": "Southeast Light East",
+    "segment": "mohegan",
+    "feature_type": "bluff",
+    "retreat_rate_ft_yr": -2.1,
+    "rate_uncertainty_ft_yr": 0.4,
+    "trend": "erosion",
+    "bluff_height_ft": 150,
+    "beach_width_ft": 25,
+    "crest_lon": -71.553631,
+    "crest_lat": 41.152338,
+    "landward_bearing_deg": 342.4,
+    "baseline_year": 2024,
+    "record_period": "1939-2024",
+    "sediment_direction": "East along the south shore, then north",
+    "sediment_direction_deg": 80,
+    "sediment_note": "Bluff sediment is carried east around Southeast Light, then north by longshore drift past Ballard's toward Crescent Beach. The bluffs are the main sand source for the east-shore beaches.",
+    "source": "Starter transect modelled on ECSU/URI bluff-to-beach monitoring. Replace via ingest_gis.py."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "MB-02",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.556872,
+      41.15346
+     ],
+     [
+      -71.556396,
+      41.151056
+     ]
+    ]
+   },
+   "properties": {
+    "id": "MB-02",
+    "name": "Southeast Light West",
+    "segment": "mohegan",
+    "feature_type": "bluff",
+    "retreat_rate_ft_yr": -2.6,
+    "rate_uncertainty_ft_yr": 0.4,
+    "trend": "erosion",
+    "bluff_height_ft": 165,
+    "beach_width_ft": 20,
+    "crest_lon": -71.556599,
+    "crest_lat": 41.15208,
+    "landward_bearing_deg": 353.2,
+    "baseline_year": 2024,
+    "record_period": "1939-2024",
+    "sediment_direction": "East along the south shore, then north",
+    "sediment_direction_deg": 80,
+    "sediment_note": "Bluff sediment is carried east around Southeast Light, then north by longshore drift past Ballard's toward Crescent Beach. The bluffs are the main sand source for the east-shore beaches.",
+    "source": "Starter transect modelled on ECSU/URI bluff-to-beach monitoring. Replace via ingest_gis.py."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "MB-03",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.559844,
+      41.152914
+     ],
+     [
+      -71.55965,
+      41.150488
+     ]
+    ]
+   },
+   "properties": {
+    "id": "MB-03",
+    "name": "Mohegan Staircase",
+    "segment": "mohegan",
+    "feature_type": "bluff",
+    "retreat_rate_ft_yr": -3.2,
+    "rate_uncertainty_ft_yr": 0.4,
+    "trend": "erosion",
+    "bluff_height_ft": 185,
+    "beach_width_ft": 15,
+    "crest_lon": -71.559732,
+    "crest_lat": 41.151521,
+    "landward_bearing_deg": 358.2,
+    "baseline_year": 2024,
+    "record_period": "1939-2024",
+    "sediment_direction": "East along the south shore, then north",
+    "sediment_direction_deg": 80,
+    "sediment_note": "Bluff sediment is carried east around Southeast Light, then north by longshore drift past Ballard's toward Crescent Beach. The bluffs are the main sand source for the east-shore beaches.",
+    "source": "Starter transect modelled on ECSU/URI bluff-to-beach monitoring. Replace via ingest_gis.py."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "MB-04",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.563348,
+      41.152173
+     ],
+     [
+      -71.562195,
+      41.149903
+     ]
+    ]
+   },
+   "properties": {
+    "id": "MB-04",
+    "name": "Mohegan Central",
+    "segment": "mohegan",
+    "feature_type": "bluff",
+    "retreat_rate_ft_yr": -2.9,
+    "rate_uncertainty_ft_yr": 0.4,
+    "trend": "erosion",
+    "bluff_height_ft": 170,
+    "beach_width_ft": 18,
+    "crest_lon": -71.562686,
+    "crest_lat": 41.15087,
+    "landward_bearing_deg": 340.7,
+    "baseline_year": 2024,
+    "record_period": "1939-2024",
+    "sediment_direction": "East along the south shore, then north",
+    "sediment_direction_deg": 80,
+    "sediment_note": "Bluff sediment is carried east around Southeast Light, then north by longshore drift past Ballard's toward Crescent Beach. The bluffs are the main sand source for the east-shore beaches.",
+    "source": "Starter transect modelled on ECSU/URI bluff-to-beach monitoring. Replace via ingest_gis.py."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "MB-05",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.566808,
+      41.150739
+     ],
+     [
+      -71.565433,
+      41.148542
+     ]
+    ]
+   },
+   "properties": {
+    "id": "MB-05",
+    "name": "Mohegan West",
+    "segment": "mohegan",
+    "feature_type": "bluff",
+    "retreat_rate_ft_yr": -2.4,
+    "rate_uncertainty_ft_yr": 0.4,
+    "trend": "erosion",
+    "bluff_height_ft": 145,
+    "beach_width_ft": 25,
+    "crest_lon": -71.566018,
+    "crest_lat": 41.149477,
+    "landward_bearing_deg": 336.4,
+    "baseline_year": 2024,
+    "record_period": "1939-2024",
+    "sediment_direction": "East along the south shore, then north",
+    "sediment_direction_deg": 80,
+    "sediment_note": "Bluff sediment is carried east around Southeast Light, then north by longshore drift past Ballard's toward Crescent Beach. The bluffs are the main sand source for the east-shore beaches.",
+    "source": "Starter transect modelled on ECSU/URI bluff-to-beach monitoring. Replace via ingest_gis.py."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "MB-06",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.571339,
+      41.151178
+     ],
+     [
+      -71.570936,
+      41.148766
+     ]
+    ]
+   },
+   "properties": {
+    "id": "MB-06",
+    "name": "Black Rock Approach",
+    "segment": "mohegan",
+    "feature_type": "bluff",
+    "retreat_rate_ft_yr": -1.8,
+    "rate_uncertainty_ft_yr": 0.4,
+    "trend": "erosion",
+    "bluff_height_ft": 120,
+    "beach_width_ft": 35,
+    "crest_lon": -71.571108,
+    "crest_lat": 41.149793,
+    "landward_bearing_deg": 354.5,
+    "baseline_year": 2024,
+    "record_period": "1939-2024",
+    "sediment_direction": "East along the south shore, then north",
+    "sediment_direction_deg": 80,
+    "sediment_note": "Bluff sediment is carried east around Southeast Light, then north by longshore drift past Ballard's toward Crescent Beach. The bluffs are the main sand source for the east-shore beaches.",
+    "source": "Starter transect modelled on ECSU/URI bluff-to-beach monitoring. Replace via ingest_gis.py."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "BB-01",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.551661,
+      41.165614
+     ],
+     [
+      -71.550147,
+      41.167004
+     ]
+    ]
+   },
+   "properties": {
+    "id": "BB-01",
+    "name": "Ballard's South",
+    "segment": "ballards",
+    "feature_type": "beach",
+    "retreat_rate_ft_yr": -1.4,
+    "rate_uncertainty_ft_yr": 0.3,
+    "trend": "erosion",
+    "bluff_height_ft": 14,
+    "beach_width_ft": 60,
+    "crest_lon": -71.550904,
+    "crest_lat": 41.166309,
+    "landward_bearing_deg": 221.1,
+    "baseline_year": 2024,
+    "record_period": "1939-2024",
+    "sediment_direction": "North",
+    "sediment_direction_deg": 0,
+    "sediment_note": "Sits in the northward drift path between the bluffs and Old Harbor; the Old Harbor breakwater interrupts the supply to Crescent Beach.",
+    "source": "Starter transect modelled on ECSU/URI bluff-to-beach monitoring. Replace via ingest_gis.py."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "BB-02",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.553872,
+      41.168133
+     ],
+     [
+      -71.55161,
+      41.168697
+     ]
+    ]
+   },
+   "properties": {
+    "id": "BB-02",
+    "name": "Ballard's North",
+    "segment": "ballards",
+    "feature_type": "beach",
+    "retreat_rate_ft_yr": -1.1,
+    "rate_uncertainty_ft_yr": 0.3,
+    "trend": "erosion",
+    "bluff_height_ft": 12,
+    "beach_width_ft": 75,
+    "crest_lon": -71.552741,
+    "crest_lat": 41.168415,
+    "landward_bearing_deg": 253.4,
+    "baseline_year": 2024,
+    "record_period": "1939-2024",
+    "sediment_direction": "North",
+    "sediment_direction_deg": 0,
+    "sediment_note": "Sits in the northward drift path between the bluffs and Old Harbor; the Old Harbor breakwater interrupts the supply to Crescent Beach.",
+    "source": "Starter transect modelled on ECSU/URI bluff-to-beach monitoring. Replace via ingest_gis.py."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "CB-01",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.566744,
+      41.180021
+     ],
+     [
+      -71.56428,
+      41.180698
+     ]
+    ]
+   },
+   "properties": {
+    "id": "CB-01",
+    "name": "Crescent Beach South",
+    "segment": "crescent",
+    "feature_type": "dune",
+    "retreat_rate_ft_yr": -0.6,
+    "rate_uncertainty_ft_yr": 0.3,
+    "trend": "erosion",
+    "bluff_height_ft": 12,
+    "beach_width_ft": 110,
+    "crest_lon": -71.565456,
+    "crest_lat": 41.180375,
+    "landward_bearing_deg": 251.7,
+    "baseline_year": 2024,
+    "record_period": "1939-2024",
+    "sediment_direction": "North",
+    "sediment_direction_deg": 5,
+    "sediment_note": "Northward longshore drift moves sand from the Old Harbor end toward Clay Head and Sandy Point.",
+    "source": "Starter transect modelled on ECSU/URI bluff-to-beach monitoring. Replace via ingest_gis.py."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "CB-02",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.568149,
+      41.184326
+     ],
+     [
+      -71.565548,
+      41.184572
+     ]
+    ]
+   },
+   "properties": {
+    "id": "CB-02",
+    "name": "Fred Benson Town Beach",
+    "segment": "crescent",
+    "feature_type": "dune",
+    "retreat_rate_ft_yr": -0.9,
+    "rate_uncertainty_ft_yr": 0.3,
+    "trend": "erosion",
+    "bluff_height_ft": 14,
+    "beach_width_ft": 120,
+    "crest_lon": -71.566789,
+    "crest_lat": 41.184455,
+    "landward_bearing_deg": 264.6,
+    "baseline_year": 2024,
+    "record_period": "1939-2024",
+    "sediment_direction": "North",
+    "sediment_direction_deg": 5,
+    "sediment_note": "Northward longshore drift moves sand from the Old Harbor end toward Clay Head and Sandy Point.",
+    "source": "Starter transect modelled on ECSU/URI bluff-to-beach monitoring. Replace via ingest_gis.py."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "CB-03",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.568135,
+      41.188664
+     ],
+     [
+      -71.565534,
+      41.188419
+     ]
+    ]
+   },
+   "properties": {
+    "id": "CB-03",
+    "name": "Scotch Beach",
+    "segment": "crescent",
+    "feature_type": "dune",
+    "retreat_rate_ft_yr": -1.2,
+    "rate_uncertainty_ft_yr": 0.3,
+    "trend": "erosion",
+    "bluff_height_ft": 10,
+    "beach_width_ft": 85,
+    "crest_lon": -71.566775,
+    "crest_lat": 41.188536,
+    "landward_bearing_deg": 278.8,
+    "baseline_year": 2024,
+    "record_period": "1939-2024",
+    "sediment_direction": "North",
+    "sediment_direction_deg": 5,
+    "sediment_note": "Northward longshore drift moves sand from the Old Harbor end toward Clay Head and Sandy Point.",
+    "source": "Starter transect modelled on ECSU/URI bluff-to-beach monitoring. Replace via ingest_gis.py."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "CB-04",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.566846,
+      41.193324
+     ],
+     [
+      -71.564308,
+      41.192825
+     ]
+    ]
+   },
+   "properties": {
+    "id": "CB-04",
+    "name": "Crescent Beach North",
+    "segment": "crescent",
+    "feature_type": "dune",
+    "retreat_rate_ft_yr": -0.4,
+    "rate_uncertainty_ft_yr": 0.3,
+    "trend": "erosion",
+    "bluff_height_ft": 16,
+    "beach_width_ft": 95,
+    "crest_lon": -71.565519,
+    "crest_lat": 41.193063,
+    "landward_bearing_deg": 286.3,
+    "baseline_year": 2024,
+    "record_period": "1939-2024",
+    "sediment_direction": "North",
+    "sediment_direction_deg": 5,
+    "sediment_note": "Northward longshore drift moves sand from the Old Harbor end toward Clay Head and Sandy Point.",
+    "source": "Starter transect modelled on ECSU/URI bluff-to-beach monitoring. Replace via ingest_gis.py."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "CB-05",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.562576,
+      41.201709
+     ],
+     [
+      -71.560323,
+      41.200696
+     ]
+    ]
+   },
+   "properties": {
+    "id": "CB-05",
+    "name": "Mansion Beach",
+    "segment": "crescent",
+    "feature_type": "dune",
+    "retreat_rate_ft_yr": 0.2,
+    "rate_uncertainty_ft_yr": 0.3,
+    "trend": "accretion",
+    "bluff_height_ft": 18,
+    "beach_width_ft": 130,
+    "crest_lon": -71.561399,
+    "crest_lat": 41.201179,
+    "landward_bearing_deg": 302.5,
+    "baseline_year": 2024,
+    "record_period": "1939-2024",
+    "sediment_direction": "North",
+    "sediment_direction_deg": 5,
+    "sediment_note": "Northward longshore drift moves sand from the Old Harbor end toward Clay Head and Sandy Point.",
+    "source": "Starter transect modelled on ECSU/URI bluff-to-beach monitoring. Replace via ingest_gis.py."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "NL-01",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.574982,
+      41.226444
+     ],
+     [
+      -71.57756,
+      41.226078
+     ]
+    ]
+   },
+   "properties": {
+    "id": "NL-01",
+    "name": "Sandy Point / North Light",
+    "segment": "north",
+    "feature_type": "dune",
+    "retreat_rate_ft_yr": 0.8,
+    "rate_uncertainty_ft_yr": 0.3,
+    "trend": "accretion",
+    "bluff_height_ft": 8,
+    "beach_width_ft": 160,
+    "crest_lon": -71.57633,
+    "crest_lat": 41.226253,
+    "landward_bearing_deg": 81.0,
+    "baseline_year": 2024,
+    "record_period": "1939-2024",
+    "sediment_direction": "North / northwest",
+    "sediment_direction_deg": 340,
+    "sediment_note": "Terminus of the northward drift cell: sand accumulates at the Sandy Point spit, so this reach accretes.",
+    "source": "Starter transect modelled on ECSU/URI bluff-to-beach monitoring. Replace via ingest_gis.py."
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "NL-02",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -71.572915,
+      41.224997
+     ],
+     [
+      -71.571345,
+      41.226584
+     ]
+    ]
+   },
+   "properties": {
+    "id": "NL-02",
+    "name": "Sandy Point East",
+    "segment": "north",
+    "feature_type": "dune",
+    "retreat_rate_ft_yr": 0.5,
+    "rate_uncertainty_ft_yr": 0.3,
+    "trend": "accretion",
+    "bluff_height_ft": 10,
+    "beach_width_ft": 140,
+    "crest_lon": -71.572094,
+    "crest_lat": 41.225827,
+    "landward_bearing_deg": 218.4,
+    "baseline_year": 2024,
+    "record_period": "1939-2024",
+    "sediment_direction": "North / northwest",
+    "sediment_direction_deg": 340,
+    "sediment_note": "Terminus of the northward drift cell: sand accumulates at the Sandy Point spit, so this reach accretes.",
+    "source": "Starter transect modelled on ECSU/URI bluff-to-beach monitoring. Replace via ingest_gis.py."
+   }
+  }
+ ]
+}
